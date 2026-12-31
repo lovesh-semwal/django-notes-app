@@ -20,14 +20,14 @@ pipeline{
         stage("Build"){
             steps{
                 script{
-                    docker_build("notes-app","latest","lovesh-semwal")
+                    docker_build("notes-app","latest","loveshsemwal")
                 }
             }
         }
         stage("Push to DockerHub"){
             steps{
                 script{
-                    docker_push("notes-app","latest","lovesh-semwal")
+                    docker_push("notes-app","latest","loveshsemwal")
                 }
             }
         }

@@ -20,7 +20,7 @@ pipeline{
         stage("Build"){
             steps{
                 script{
-                    dockerbuild("notes-app","latest","lovesh-semwal")
+                    docker_build("notes-app","latest","lovesh-semwal")
                 }
             }
         }
